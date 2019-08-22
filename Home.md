@@ -25,7 +25,8 @@ list 장점<br/>
 - 포인터와 const의 의미를 확실히 알아야한다. const의 경우 상수라는 의미로, 해당 변수는 한번 정해지면 변경할 수 없다. 그런데 포인터 const의 경우 헷갈리기 쉽다. 예를들어 const int *p = &a 인 경우 *p = 3로 해당 변수의 값을 바꾸는 것은 불가능하지만 p = &b 처럼 포인터가 가리키는 값을 바꾸는 것은 가능하다.(여기서 a=3은 가능하다 a는 const가 아니기때문에) 반대로 int const *p의 경우 p=&b가 불가능하지만 *p=3은 가능하다<br/>
 const int *p 는 가리키는 변수의 값을 바꾸지 마라, int const *p는 가리키는 변수, 즉 p의 값을 바꾸지 마라 이다. const 바로 뒤의 것을 바꾸지 말라고 이해하는게 좋을거같음
 - 래퍼런스 const도 있는데 주로 값을 복사할때, 즉 값을 읽기만 하고 변경되지 않아야 할 때 쓴다. (const int& ref) int& ref 의 경우 ref가 가리키는 값을 변경할 수 있지만 const의 경우 변경할수없음 물론 const인 경우도 가리키는 값을 변경할 수 없다
-아마 const int const *p 랑 const int &ref랑 비슷한거같음 (근데 왜 const int 는 안쓰고 const int&를 쓰는것인지?)
+아마 const int const *p 랑 const int &ref랑 비슷한거같음 <br/>
+(근데 왜 const int 는 안쓰고 const int&를 쓰는것인지?) --> 래퍼런스로 넘기는 것이 value로 넘기는 것보다 효율이 좋고 빠르다 왜냐하면 value로 넘기면 그 값을 복사해야 하지만 래퍼런스로 넘기면 그럴 필요가 없다
 1. Python
 
 1. Other
