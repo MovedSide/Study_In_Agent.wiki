@@ -33,7 +33,7 @@ const int *p 는 가리키는 변수의 값을 바꾸지 마라, int const *p는
 - explicit는 생성자에 사용하는 키워드이다. A 라는 클래스에 A(int a) 라는 생성자가 있고, func(A a) 라는 함수가 있다 하면 원래는 A클래스를 가진 변수가 함수의 인자로 들어가야 하지만 func(3)과 같은 식으로 코드가 작성되어도 자동으로 A(3)으로 진행된다. 이렇게 자동으로 생성자가 작동하는 것은 암시적이기 때문인데, 이것을 막기 위해 explicit를 붙인다. 생성자에 explicit A(int a) 와 같은 식으로 생성자를 만들면 func(3)은 작동하지 않는다. A q = 3 도 마찬가지로 실행안됨 즉, explicit를 붙인 생성자는 A q(3) 로만 실행 가능하다.
 - 변수를 생성할 때 mutable을 붙여서 선언하면 const 함수에서도 해당 변수를 변경할 수 있다.
 - (리턴 타입) operator(연산자) (연산자가 받는 인자) 연산자 오버로딩을 하기 위한 함수 선언이다. **절 대 외 워**<br/>
-예) bool operator==(MyString& str), Complex& operator+(const Complex& c) 
+예) bool operator==(MyString& str), Complex operator+(const Complex& c); (Complex&가 아니다 왜아닌지는 생각해보기)
 # Python
 
 # Other
