@@ -28,7 +28,7 @@ const int *p 는 가리키는 변수의 값을 바꾸지 마라, int const *p는
 내가 이해한 바로는 const int const *p 랑 const int &ref랑 비슷한거같음 <br/>
 (근데 왜 const int 는 안쓰고 const int&를 쓰는것인지?) --> 래퍼런스로 넘기는 것이 value로 넘기는 것보다 효율이 좋고 빠르다 왜냐하면 value로 넘기면 그 값을 복사해야 하지만 래퍼런스로 넘기면 그럴 필요가 없다 그러므로 읽기 전용의 변수는 const 래퍼런스로 사용하도록 합시다.
 - 함수에서 return자료형이 int 인것과 int& 인것은 비슷해보이지만 차이점을 확실히 알아야한다 int는 값을 return하는것이고 int&는 해당 변수를 return하는 것이다. 즉, return 값을 둘다 a라고 하면 int& 에서는 get_a()=3 이 a=3처럼 되지만, int에서는 4=3 과 같은 식으로 된다는 것이다.
-- const 함수는 함수 내에서 값을 바꾸지 않는 함수
+- const 함수는 함수 내에서 값을 바꾸지 않는 함수 이 함수에서는 const 함수만이 호출 가능하다.
 # Python
 
 # Other
