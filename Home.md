@@ -32,6 +32,10 @@ const int *p 는 가리키는 변수의 값을 바꾸지 마라, int const *p는
 - using namespace std를 사용하지 말아야 하는 이유 : 혹시 std에 있는 것과 내가 만든 함수가 겹칠 수 있기 때문에. 프로젝트가 커지면 커질수록 이 확률은 높아진다. std::cout 을 쓰는 습관을 들이자( 근데 인터넷에는 using namespace std를 쓰는 곳이 많은데 이게 맞는 건지 모르겠음 )
 - explicit는 생성자에 사용하는 키워드이다. A 라는 클래스에 A(int a) 라는 생성자가 있고, func(A a) 라는 함수가 있다 하면 원래는 A클래스를 가진 변수가 함수의 인자로 들어가야 하지만 func(3)과 같은 식으로 코드가 작성되어도 자동으로 A(3)으로 진행된다. 이렇게 자동으로 생성자가 작동하는 것은 암시적이기 때문인데, 이것을 막기 위해 explicit를 붙인다. 생성자에 explicit A(int a) 와 같은 식으로 생성자를 만들면 func(3)은 작동하지 않는다. A q = 3 도 마찬가지로 실행안됨 즉, explicit를 붙인 생성자는 A q(3) 로만 실행 가능하다.
 - 변수를 생성할 때 mutable을 붙여서 선언하면 const 함수에서도 해당 변수를 변경할 수 있다.
+- friend 키워드는 private 던 protected 던 모든 것을 public 처리한다.<br/>
+1. friend 클래스 -> 클래스 내에서 다른 클래스에 friend를 붙이면 friend를 붙인 클래스는 해당 클래스를 public 처리하여 접근 가능하다<br/>
+2. friend 멤버함수 -> 함수에 friend를 붙이면 해당 함수는 그 클래스를 public 처리한다.
+3. frined 전역함수 -> 함수 선언시 friend를 붙인다. 이건 이해가 안댐... (참고 : https://genesis8.tistory.com/98 )
 - (리턴 타입) operator(연산자) (연산자가 받는 인자) 연산자 오버로딩을 하기 위한 함수 선언이다. **절 대 외 워**<br/>
 예) bool operator==(MyString& str), Complex operator+(const Complex& c); (Complex&가 아니다 왜아닌지는 생각해보기)
 # Python
