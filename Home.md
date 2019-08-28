@@ -35,7 +35,7 @@ const int *p 는 가리키는 변수의 값을 바꾸지 마라, int const *p는
 - friend 키워드는 private 던 protected 던 모든 것을 public 처리한다.<br/>
 1. friend 클래스 -> 클래스 내에서 다른 클래스에 friend를 붙이면 friend를 붙인 클래스는 해당 클래스를 public 처리하여 접근 가능하다<br/>
 2. friend 멤버함수 -> 함수에 friend를 붙이면 해당 함수는 그 클래스를 public 처리한다.
-3. frined 전역함수 -> 함수 선언시 friend를 붙인다. 이건 이해가 안댐... (참고 : https://genesis8.tistory.com/98 )
+3. frined 전역함수 -> 함수 선언시 friend를 붙인다. 이건 이해가 안댐...왜쓰는거징 <br/>(참고 : https://genesis8.tistory.com/98 )
 - (리턴 타입) operator(연산자) (연산자가 받는 인자) 연산자 오버로딩을 하기 위한 함수 선언이다. **절 대 외 워**<br/>
 예) bool operator==(MyString& str), Complex operator+(const Complex& c); (Complex&가 아니다 왜아닌지는 생각해보기)
 # Python
