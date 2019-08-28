@@ -38,6 +38,7 @@ const int *p 는 가리키는 변수의 값을 바꾸지 마라, int const *p는
 3. frined 전역함수 -> 함수 선언시 friend를 붙인다. 이건 이해가 안댐... 연산자오버로딩때 쓴다 <br/>(참고 : https://genesis8.tistory.com/98 )
 - (리턴 타입) operator(연산자) (연산자가 받는 인자) 연산자 오버로딩을 하기 위한 함수 선언이다. **절 대 외 워**<br/>
 예) bool operator==(MyString& str), Complex operator+(const Complex& c); (return이 Complex&가 아니다 )
+- C에서의 int p = (int)doube_val 과 같은식으로 캐스팅(형변환)을 했는데, 실수가 발생할 수 있고, 이 때 컴파일러는 이것을 오류로 발생시키지 않아서 실수에 매우 취약하다. 또한 보기에도 좋은 코드도 아니다. 아무튼 안좋음 따라서 C++에서는 캐스팅을 다르게 한다
 # Python
 
 # Other
